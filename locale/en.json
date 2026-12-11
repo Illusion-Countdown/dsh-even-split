@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Even split",
+    "description": "Keeps the right Sidebar and the conversation at equal widths, and re-splits them when the left Sidebar collapses.",
+    "detail": "docs/DETAIL.md"
+  }
+}

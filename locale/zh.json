@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "对半分栏",
+    "description": "让右侧文件面板与对话框始终等宽并排；收起左侧会话栏时两栏一起重新对半分。",
+    "detail": "docs/DETAIL.md"
+  }
+}
